@@ -707,7 +707,7 @@ public:
 };
 
 int main() {
-    string connStr = "dbname=password_manager user=postgres password=root host=localhost";
+    string connStr = "dbname=password_manager user=postgres password=alter host=localhost";
     try {
         PasswordManager manager(connStr);
         manager.showMenu();
